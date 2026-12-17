@@ -1,0 +1,34 @@
+.env
+.venv/
+__pycache__/
+bot.db
+bot.db-wal
+bot.db-shm
+bot.log
+bot.demo.db*
+.demo-media/
+node_modules/
+.svelte-kit/
+mini-app/build/
+mini-app/.env*
+
+# Local coursework and agent instructions
+/kursovaya/
+/ТЗ.md
+/ТЗ Mini App.md
+/.claude/
+/.codex/
+/.agents/
+AGENTS.md
+CLAUDE.md
+
+# Local credentials and databases
+.env*
+!/.env.example
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log

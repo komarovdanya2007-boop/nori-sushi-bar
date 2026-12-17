@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="390" height="64" rx="0" fill="#D9D9D9"/>
+  <text x="16" y="40" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#000000">‹</text>
+  <circle cx="56" cy="32" r="18" fill="#8F8F8F"/>
+  <text x="56" y="37.04" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#FFFFFF">С</text>
+  <text x="84" y="28" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#000000">Суши-бар</text>
+  <text x="84" y="46" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#3A3A3A">бот</text>
+  <rect x="12" y="84" width="336" height="430" rx="14" fill="#D9D9D9"/>
+  <rect x="12" y="84" width="336" height="190" rx="14" fill="#BDBDBD"/>
+  <text x="180" y="183.68" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">Фото заведения</text>
+  <text x="26" y="294" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#000000">О нас</text>
+  <text x="26" y="321" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Адрес: г. Москва, ул. Пушкина, 10</text>
+  <text x="26" y="340" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Телефон: +7 900 000-00-00</text>
+  <text x="26" y="359" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Часы работы: 10:00–23:00</text>
+  <text x="26" y="378" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Зона доставки: В пределах 5 км от заведения</text>
+  <text x="26" y="405" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Доставка — 200 ₽, бесплатно от 2 000 ₽.</text>
+  <text x="26" y="424" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Минимальный заказ на доставку — 800 ₽.</text>
+  <text x="26" y="443" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Самовывоз — скидка 10%.</text>
+  <text x="26" y="462" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Оплата при получении: наличными, картой или</text>
+  <text x="26" y="481" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">переводом.</text>
+  <text x="336" y="506" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end" fill="#3A3A3A">12:30</text>
+  <rect x="12" y="520" width="336" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="180" y="544.68" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">◁ Назад</text>
+  <rect x="0" y="780" width="390" height="64" rx="0" fill="#D9D9D9"/>
+  <rect x="12" y="792" width="40" height="40" rx="20" fill="#BDBDBD"/>
+  <text x="32" y="817.76" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#000000">≡</text>
+  <rect x="62" y="792" width="316" height="40" rx="20" fill="#FFFFFF"/>
+  <text x="78" y="817" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#3A3A3A">Сообщение</text>
+</svg>

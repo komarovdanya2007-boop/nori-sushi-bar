@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="390" height="64" rx="0" fill="#D9D9D9"/>
+  <text x="16" y="40" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#000000">‹</text>
+  <circle cx="56" cy="32" r="18" fill="#8F8F8F"/>
+  <text x="56" y="37.04" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#FFFFFF">С</text>
+  <text x="84" y="28" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#000000">Суши-бар</text>
+  <text x="84" y="46" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#3A3A3A">бот</text>
+  <text x="195" y="96" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle" fill="#3A3A3A">/ADMIN В ЛИЧКЕ С БОТОМ</text>
+  <rect x="302" y="108" width="76" height="39" rx="14" fill="#BDBDBD"/>
+  <text x="316" y="132" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#000000">/admin</text>
+  <rect x="12" y="159" width="336" height="80" rx="14" fill="#D9D9D9"/>
+  <text x="26" y="179" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#000000">Панель администратора</text>
+  <text x="26" y="206" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Выберите раздел:</text>
+  <text x="336" y="231" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end" fill="#3A3A3A">12:30</text>
+  <rect x="12" y="245" width="165" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="94.5" y="269.32" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#000000">Заказы</text>
+  <rect x="183" y="245" width="165" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="265.5" y="269.32" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#000000">Блюда</text>
+  <rect x="12" y="291" width="165" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="94.5" y="315.32" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#000000">Добавить блюдо</text>
+  <rect x="183" y="291" width="165" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="265.5" y="315.32" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#000000">Категории</text>
+  <rect x="12" y="337" width="165" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="94.5" y="361.32" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#000000">Статистика</text>
+  <rect x="183" y="337" width="165" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="265.5" y="361.32" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="middle" fill="#000000">Рассылка</text>
+  <rect x="12" y="383" width="336" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="180" y="407.68" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">Настройки</text>
+  <rect x="12" y="443" width="336" height="80" rx="14" fill="#D9D9D9"/>
+  <text x="26" y="463" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#000000">Заказы</text>
+  <text x="26" y="490" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#000000">Выберите список:</text>
+  <text x="336" y="515" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end" fill="#3A3A3A">12:30</text>
+  <rect x="12" y="529" width="336" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="180" y="553.68" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">Активные (3)</text>
+  <rect x="12" y="575" width="336" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="180" y="599.68" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">Новые (1)</text>
+  <rect x="12" y="621" width="336" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="180" y="645.68" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">За сегодня (5)</text>
+  <rect x="12" y="667" width="336" height="40" rx="10" fill="#BDBDBD"/>
+  <text x="180" y="691.68" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">◁ Назад</text>
+  <rect x="0" y="780" width="390" height="64" rx="0" fill="#D9D9D9"/>
+  <rect x="12" y="792" width="40" height="40" rx="20" fill="#BDBDBD"/>
+  <text x="32" y="817.76" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" text-anchor="middle" fill="#000000">≡</text>
+  <rect x="62" y="792" width="316" height="40" rx="20" fill="#FFFFFF"/>
+  <text x="78" y="817" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#3A3A3A">Сообщение</text>
+</svg>
